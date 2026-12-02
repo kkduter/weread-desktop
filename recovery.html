@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微信读书 · 连接中断</title>
+<link rel="stylesheet" href="recovery.css">
+<main>
+  <h1>暂时无法打开微信读书</h1>
+  <p>请检查网络连接。连接恢复后，客户端会自动重试。</p>
+  <nav aria-label="页面恢复">
+    <button id="retry">立即重试</button>
+    <button id="back">返回</button>
+    <button id="home">首页</button>
+  </nav>
+  <p id="status" role="status"></p>
+</main>
+<script src="recovery.js"></script>
+</html>

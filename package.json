@@ -1,0 +1,15 @@
+{
+  "name": "weread-local",
+  "version": "1.0.0",
+  "description": "微信读书 · 桌面阅读，一个面向 Linux 的非官方网页版封装",
+  "private": true,
+  "main": "main.cjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "electron .",
+    "check": "node --check main.cjs && node --check recovery-preload.cjs && node --check recovery.js"
+  },
+  "devDependencies": {
+    "electron": "45.6.0"
+  }
+}
